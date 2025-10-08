@@ -1,0 +1,11 @@
+order_id,customer_id,customer_name,customer_city,product_id,product_name,category,price,quantity,discount,total_amount
+1,C001,Alice,Delhi,P101,Laptop,Electronics,60000,1,10,54000
+2,C002,Bob,Mumbai,P102,Phone,Electronics,30000,2,5,57000
+3,C001,Alice,Delhi,P103,Mouse,Accessories,1000,3,0,3000
+4,C003,Charlie,Bangalore,P104,Keyboard,Accessories,1500,1,0,1500
+5,C004,Diana,Pune,P105,Headphones,Accessories,2000,2,10,3600
+6,C002,Bob,Mumbai,P103,Mouse,Accessories,1000,1,0,1000
+7,C005,Eva,Chennai,P106,Monitor,Electronics,12000,1,15,10200
+8,C003,Charlie,Bangalore,P107,Webcam,Accessories,2500,1,5,2375
+9,C001,Alice,Delhi,P101,Laptop,Electronics,60000,1,5,57000
+10,C004,Diana,Pune,P108,Printer,Electronics,15000,1,0,15000
